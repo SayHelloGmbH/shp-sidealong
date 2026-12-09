@@ -44,6 +44,7 @@ The Comments item is also removed from the admin bar whenever "Allow people to s
 ### Media Library
 
 - **Alt text column**: Adds an "Alt text" column after the File column in the media library list view. Images without alt text show a dash; other file types leave the cell empty.
+- In-browser image conversion is disabled until it's been fully tested.
 
 ### Translations
 

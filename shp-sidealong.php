@@ -5,7 +5,7 @@
  * Description:       Adds Sidealong functionality to the website.
  * Author:            Say Hello GmbH
  * Author URI:        https://sayhello.ch/
- * Version:           1.11.1
+ * Version:           1.12.0
  * Requires PHP:      8.0
  * Text Domain:       shp-sidealong
  * Domain Path:       /languages
@@ -62,6 +62,8 @@ if (!class_exists(Sidealong::class)) {
 
 			add_filter('manage_media_columns', [$this, 'addAltTextColumn']);
 			add_action('manage_media_custom_column', [$this, 'renderAltTextColumn'], 10, 2);
+
+			add_filter('wp_client_side_media_processing_enabled', '__return_false');
 		}
 
 		/**
